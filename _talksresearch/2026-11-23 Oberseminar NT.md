@@ -1,5 +1,5 @@
 ---
-title: "Oberseminar analytic number theory"
+title: "Oberseminar on analytic number theory"
 collection: talks
 talktitle: "Counting M-points of bounded height on toric varieties"
 venue: "Georg-August Universität Göttingen"
